@@ -1,5 +1,5 @@
 ## Implementation Details
-This section of the wiki describes and documents the algorithms central to the application.
+This section of the wiki describes and documents the algorithms central to the application -- *identification*, *tracking*, and *quantification*.
 
 ### Identification
 
@@ -19,7 +19,7 @@ Divide the precipitation field at each time step into individual storms by calli
 
 ### Tracking
 
-Track rainstorm events over time by calling calling `track`.
+Build and track rainstorm events over time by calling calling `track`.
 
 #### Signature
 
